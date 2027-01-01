@@ -1,0 +1,12 @@
+/lua_modules/
+/dist/
+*.luac
+*.o
+*.so
+*.dll
+*.log
+.env
+!/lib/forms/**/*.dll
+dist
+lib
+tests
